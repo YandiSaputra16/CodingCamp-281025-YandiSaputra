@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My To-Do List</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header Section -->
+        <header class="header">
+            <div class="header-content">
+                <h1><img src="assets/laptop_windows.png" alt="laptop_windows" width="60">To Do List</h1>
+                <p class="subtitle">Organize your day, achieve your goals</p>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Input Form Section -->
+            <section class="input-section">
+                <h2>Add New Task</h2>
+                <form id="todoForm" class="todo-form">
+                    <div class="form-group">
+                        <label for="todoInput">Task Description</label>
+                        <input 
+                            type="text" 
+                            id="todoInput" 
+                            placeholder="What do you need to do?"
+                            required
+                        >
+                        <span class="error-message" id="todoError"></span>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="dateInput">Due Date</label>
+                        <input 
+                            type="date" 
+                            id="dateInput"
+                            required
+                        >
+                        <span class="error-message" id="dateError"></span>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary">
+                        <span><img src="assets/add.png" alt="add" width="35"></span> Add Task
+                    </button>
+                </form>
+            </section>
+
+            <!-- Filter Section -->
+            <section class="filter-section">
+                <h3>Filter Tasks</h3>
+                <div class="filter-buttons">
+                    <button class="btn-filter active" data-filter="all">
+                        All Tasks <span class="badge" id="countAll">0</span>
+                    </button>
+                    <button class="btn-filter" data-filter="active">
+                        Active <span class="badge" id="countActive">0</span>
+                    </button>
+                    <button class="btn-filter" data-filter="completed">
+                        Completed <span class="badge" id="countCompleted">0</span>
+                    </button>
+                </div>
+            </section>
+
+            <!-- Todo List Section -->
+            <section class="todo-list-section">
+                <div class="todo-list-header">
+                    <h3>Your Tasks</h3>
+                    <button class="btn btn-secondary" id="clearCompleted">
+                     <img src="assets/delete.png" alt="delete" width="30">    Clear Completed
+                    </button>
+                </div>
+                
+                <div id="todoList" class="todo-list">
+                    <!-- Empty state -->
+                    <div class="empty-state" id="emptyState">
+                        <div class="empty-icon"><img src="assets/assignment_add.png" alt="assignment_add" width="75"></div>
+                        <h4> No tasks yet!</h4>
+                        <p>Add your first task to get started</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>Copyright 2025. made by YANDI SAPUTRA</p>
+        </footer>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
